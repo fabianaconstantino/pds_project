@@ -22,7 +22,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 20,Juice WRLD,https://en.wikipedia.org/wiki/Juice_Wrld,Juice WRLD,Born,"Chicago, Illinois, U.S.",Chicago,41.88194,-87.62778,OK,OK
 21,Chris Brown,https://en.wikipedia.org/wiki/Chris_Brown,Chris Brown,Born,"Tappahannock, Virginia, U.S.","Tappahannock, Virginia",37.92222,-76.86306,OK,OK
 22,Nicki Minaj,https://en.wikipedia.org/wiki/Nicki_Minaj,Nicki Minaj,Born,"Port of Spain, Trinidad and Tobago",Port of Spain,10.667,-61.517,OK,OK
-23,Lana Del Rey,https://en.wikipedia.org/wiki/Lana_Del_Rey,Lana Del Rey,Born,"New York City, U.S.[1]",New York City,40.7128,-74.0061,OK,OK
+23,Lana Del Rey,https://en.wikipedia.org/wiki/Lana_Del_Rey,Lana Del Rey,Born,"Manhattan, New York, US[1]",Manhattan,40.7127,-74.0059,OK,OK
 24,David Guetta,https://en.wikipedia.org/wiki/David_Guetta,David Guetta,Born,"Paris, France",Paris,48.8567,2.3522,OK,OK
 25,Dua Lipa,https://en.wikipedia.org/wiki/Dua_Lipa,Dua Lipa,Born,"London, England",London,51.50722,-0.1275,OK,OK
 26,Daddy Yankee,https://en.wikipedia.org/wiki/Daddy_Yankee,Daddy Yankee,Born,"San Juan, Puerto Rico","San Juan, Puerto Rico",18.40639,-66.06389,OK,OK
@@ -55,7 +55,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 53,Young Thug,https://en.wikipedia.org/wiki/Young_Thug,Young Thug,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,OK,OK
 54,Farruko,https://en.wikipedia.org/wiki/Farruko,Farruko,Born,"Bayamón, Puerto Rico","Bayamón, Puerto Rico",18.38,-66.16333,OK,OK
 55,Shawn Mendes,https://en.wikipedia.org/wiki/Shawn_Mendes,Shawn Mendes,Born,"Toronto, Ontario, Canada",Toronto,43.6525,-79.38167,OK,OK
-56,Harry Styles,https://en.wikipedia.org/wiki/Harry_Styles,Harry Styles,Born,"Redditch, Worcestershire, England",Worcestershire,52.2,-2.167,OK,OK
+56,Harry Styles,https://en.wikipedia.org/wiki/Harry_Styles,Harry Styles,Born,"Redditch, Worcestershire, England",Redditch,52.3065,-1.9457,OK,OK
 57,Queen,https://en.wikipedia.org/wiki/Queen_(band),Queen (band),Origin,"London, England",London,51.50722,-0.1275,OK,OK
 58,Sam Smith,https://en.wikipedia.org/wiki/Sam_Smith,Sam Smith,Born,"London, England",London,51.50722,-0.1275,OK,OK
 59,One Direction,https://en.wikipedia.org/wiki/One_Direction,One Direction,Origin,"London, England",London,51.50722,-0.1275,OK,OK
@@ -74,7 +74,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 72,The Beatles,https://en.wikipedia.org/wiki/The_Beatles,The Beatles,Origin,"Liverpool, England",Liverpool,53.4072,-2.9917,OK,OK
 73,Pitbull,https://en.wikipedia.org/wiki/Pitbull_(rapper),Pitbull (singer),Born,"Miami, Florida, U.S.",Miami,25.77417,-80.19361,OK,OK
 74,Nicky Jam,https://en.wikipedia.org/wiki/Nicky_Jam,Nicky Jam,Born,"Lawrence, Massachusetts, U.S.","Lawrence, Massachusetts",42.70694,-71.16361,OK,OK
-75,Playboi Carti,https://en.wikipedia.org/wiki/Playboi_Carti,Playboi Carti,Born,"Atlanta, Georgia, US",Atlanta,33.74889,-84.39,OK,OK
+75,Playboi Carti,https://en.wikipedia.org/wiki/Playboi_Carti,Playboi Carti,Born,"Atlanta, Georgia, U.S.",Atlanta,33.74889,-84.39,OK,OK
 76,Halsey,https://en.wikipedia.org/wiki/Halsey_(singer),Halsey (singer),Born,"Edison, New Jersey, US","Edison, New Jersey",40.5274,-74.3933,OK,OK
 77,Wiz Khalifa,https://en.wikipedia.org/wiki/Wiz_Khalifa,Wiz Khalifa,Born,"Minot, North Dakota, U.S.","Minot, North Dakota",48.2376139,-101.2790056,OK,OK
 78,Michael Jackson,https://en.wikipedia.org/wiki/Michael_Jackson,Michael Jackson,Born,"Gary, Indiana, US","Gary, Indiana",41.59056,-87.34694,OK,OK
@@ -239,7 +239,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 237,Macklemore,https://en.wikipedia.org/wiki/Macklemore,Macklemore,Born,"Seattle, Washington, U.S.",Seattle,47.60389,-122.33,OK,OK
 238,Anne-Marie,https://en.wikipedia.org/wiki/Anne-Marie,Anne-Marie,Born,"East Tilbury, Essex, England",East Tilbury,51.4657,0.4294,OK,OK
 239,The Rolling Stones,https://en.wikipedia.org/wiki/The_Rolling_Stones,The Rolling Stones,Origin,"London, England",London,51.50722,-0.1275,OK,OK
-240,Frank Sinatra,https://en.wikipedia.org/wiki/Frank_Sinatra,Frank Sinatra,Born,"Hoboken, New Jersey, US","Hoboken, New Jersey",40.745,-74.0325,OK,OK
+240,Frank Sinatra,https://en.wikipedia.org/wiki/Frank_Sinatra,Frank Sinatra,Born,"Hoboken, New Jersey, U.S.","Hoboken, New Jersey",40.745,-74.0325,OK,OK
 241,Robin Schulz,https://en.wikipedia.org/wiki/Robin_Schulz,Robin Schulz,Born,"Osnabrück, West Germany",Osnabrück,52.283,8.05,OK,OK
 242,Bryant Myers,https://en.wikipedia.org/wiki/Bryant_Myers,Bryant Myers,Born,"Carolina, Puerto Rico","Carolina, Puerto Rico",18.40611,-65.96722,OK,OK
 243,Gusttavo Lima,https://en.wikipedia.org/wiki/Gusttavo_Lima,Gusttavo Lima,Born,"Presidente Olegário, Minas Gerais, Brazil",Presidente Olegário,-18.41778,-46.41778,OK,OK
@@ -391,7 +391,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 389,TINI,https://en.wikipedia.org/wiki/Tini_(singer),TINI,Born,"Buenos Aires, Argentina",Buenos Aires,-34.60389,-58.38139,OK,OK
 390,Backstreet Boys,https://en.wikipedia.org/wiki/Backstreet_Boys,Backstreet Boys,Origin,"Orlando, Florida, U.S.","Orlando, Florida",28.54222,-81.37917,OK,OK
 391,Jimin,https://en.wikipedia.org/wiki/Jimin,Jimin,Born,"Busan, South Korea",Busan,35.18,129.075,OK,OK
-392,Mambo Kingz,,,,,,,,Artist page not found,No birthplace or origin
+392,Mambo Kingz,,,,,,,,Artist page not found,Artist page not found
 393,NLE Choppa,https://en.wikipedia.org/wiki/NLE_Choppa,NLE Choppa,Born,"Memphis, Tennessee, U.S.","Memphis, Tennessee",35.14611,-90.05194,OK,OK
 394,GIMS,https://en.wikipedia.org/wiki/Gims,GIMS,Born,"Kinshasa, DR Congo",Kinshasa,-4.32194,15.31194,OK,OK
 395,Calibre 50,https://en.wikipedia.org/wiki/Calibre_50,Calibre 50,Origin,"Mazatlán, Sinaloa, Mexico",Mazatlán,23.217,-106.417,OK,OK
@@ -408,7 +408,7 @@ Artist ID,Artist Name,Wikipedia Page,Search Used,Infobox Row,Birthplace/Origin,L
 406,felix jaehn,https://en.wikipedia.org/wiki/Felix_Jaehn,felix jaehn,Born,"Hamburg, Germany",Hamburg,53.55,10.0,OK,OK
 407,Niall Horan,https://en.wikipedia.org/wiki/Niall_Horan,Niall Horan,Born,"Mullingar, County Westmeath, Ireland",Mullingar,53.5224,-7.3378,OK,OK
 408,6ix9ine,https://en.wikipedia.org/wiki/6ix9ine,6ix9ine,Born,"New York City, U.S.",New York City,40.7128,-74.0061,OK,OK
-409,Nate Dogg,https://en.wikipedia.org/wiki/Nate_Dogg,Nate Dogg,Born,"Long Beach, California, U.S.","Long Beach, California",33.76833,-118.19556,OK,OK
+409,Nate Dogg,https://en.wikipedia.org/wiki/Nate_Dogg,Nate Dogg,Born,"Clarksdale, Mississippi, U.S.","Clarksdale, Mississippi",34.2,-90.567,OK,OK
 410,Noriel,https://en.wikipedia.org/wiki/Noriel,Noriel,Born,"Hato Rey, Puerto Rico",Hato Rey,18.4235,-66.0576,OK,OK
 411,Vicente Fernández,https://en.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez,Vicente Fernández,Born,"Guadalajara, Jalisco, Mexico",Guadalajara,20.67667,-103.3475,OK,OK
 412,Three Days Grace,https://en.wikipedia.org/wiki/Three_Days_Grace,Three Days Grace,Origin,"Norwood, Ontario, Canada",Asphodel–Norwood,44.35306,-78.01833,OK,OK
